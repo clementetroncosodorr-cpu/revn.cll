@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REVN</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">ENVÍOS A TODO CHILE 🇨🇱</div>
+
+<header>
+<div class="logo"><a href="#inicio">REVN</a></div>
+
+<nav>
+<a href="#inicio">INICIO</a>
+<a href="#productos">PRODUCTOS</a>
+<a href="#nosotros">NOSOTROS</a>
+<a href="#contacto">CONTACTO</a>
+</nav>
+
+<div class="cart-icon" onclick="toggleCart()">
+🛒 <span id="cart-count">0</span>
+</div>
+</header>
+
+<section class="hero" id="inicio">
+<h1>REVN</h1>
+<p>STREETWEAR BUILT DIFFERENT</p>
+<a href="#productos" class="hero-btn">COMPRAR</a>
+</section>
+
+<section class="products" id="productos"></section>
+
+<section class="about" id="nosotros">
+<h2>NOSOTROS</h2>
+<p>
+Bienvenido a REVN.<br><br>
+Esto no es una prenda cualquiera.
+Es identidad. Mentalidad. Revolución.<br><br>
+Para los que crean su propio camino.
+Para los que no siguen al resto.
+Para los que van por más.<br><br>
+REVN no significa una sola cosa.
+Significa lo que representa para ti.
+</p>
+</section>
+
+<section class="contact" id="contacto">
+<h2>CONTACTO</h2>
+
+<div class="contact-buttons">
+<a href="https://instagram.com/">INSTAGRAM</a>
+<a href="https://tiktok.com/">TIKTOK</a>
+<a href="https://wa.me/56942361269">WHATSAPP</a>
+</div>
+</section>
+
+<div class="modal" id="product-modal">
+<div class="modal-content">
+
+<span class="close" onclick="closeModal()">×</span>
+
+<div class="slider">
+<button class="arrow left" onclick="prevSlide()">❮</button>
+
+<img id="slider-image" src="">
+
+<button class="arrow right" onclick="nextSlide()">❯</button>
+</div>
+
+<div class="product-info">
+<h2 id="product-title"></h2>
+<div class="price" id="product-price"></div>
+
+<p>
+Polera oversize 100% algodón premium.<br>
+Más de 300 gramos de calidad y resistencia.
+</p>
+
+<div class="sizes">
+<button onclick="selectSize(this)">S</button>
+<button onclick="selectSize(this)">M</button>
+<button onclick="selectSize(this)">L</button>
+<button onclick="selectSize(this)">XL</button>
+</div>
+
+<div class="buttons">
+<button onclick="addToCart()">AGREGAR AL CARRO</button>
+<button onclick="buyNow()">COMPRAR AHORA</button>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="cart" id="cart">
+<h2>CARRITO</h2>
+
+<div id="cart-items"></div>
+
+<div class="cart-total">
+TOTAL: <span id="total">$0</span>
+</div>
+
+<button class="buy-cart" onclick="checkoutCart()">COMPRAR TODO</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
